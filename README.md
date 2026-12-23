@@ -1,7 +1,7 @@
 
 # Hi, I'm Inukonda Sri Vaishnavi 👋
 
-### B.Tech CSE (9.15 CGPA / 86.5% JNTUH) | Aspiring Software Engineer & Applied AI / RAG Developer
+### B.Tech CSE (9.21 CGPA / 86.5% JNTUH) | Aspiring Software Engineer & Applied AI / RAG Developer
 
 Final-year Computer Science and Engineering student at **Jyothishmathi Institute of Technology and Science (JITS), Karimnagar**, focused on building modular Python/Flask REST APIs, Retrieval-Augmented Generation (RAG) applications with OpenAI GPT, and data-driven web systems.
 
